@@ -13,7 +13,7 @@ MY SQL, TOMCAT 8.5, JSP, JAVA, HTML, JavaScript
 * Q&A DAO 개발
 * Q&A CONTROLLER 개발
 * Q&A LIST 개발
-* Q&A MENU 개발
+* Q&A UPDATE개발
 * Q&A VIEW 개발
-* Q&A VIEW 개발
+* Q&A REPLY UPDATE 개발
 * Q&A VIEW 개발
